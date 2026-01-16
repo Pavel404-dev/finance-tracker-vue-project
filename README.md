@@ -130,12 +130,6 @@ The application is automatically deployed to GitHub Pages on every push to the m
 
 ---
 
-## 📄 License
-
-MIT License
-
----
-
 <div align="center">
   <p>Made with ❤️ for Frontendové technológie course</p>
 </div>
